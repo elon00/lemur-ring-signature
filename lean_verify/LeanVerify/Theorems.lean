@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms lemur_ring_signature_reentrancy_blocked
+#print axioms lemur_ring_signature_underpaid_rejected
+#print axioms lemur_ring_signature_zero_owner_rejected
+#print axioms lemur_ring_signature_mint_preserves_cap
+#print axioms lemur_ring_signature_mint_conserves_supply_diff
+end LeanVerify
